@@ -1,4 +1,6 @@
-﻿using poo;
+﻿
+//using é utilzador para refereneciar os namespaces que estão em outros arquivos, para que possamos utilizar as classes que estão dentro deles
+using poo;
 
 Aluno aluno1 = new Aluno();
 
