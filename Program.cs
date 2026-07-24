@@ -1,7 +1,7 @@
 ﻿
 //using é utilzador para refereneciar os namespaces que estão em outros arquivos, para que possamos utilizar as classes que estão dentro deles
 using poo;
-
+//namespace é utilizado para organizar o código, evitando conflitos de nomes entre classes, métodos e variáveis. Ele cria um escopo para os elementos que estão dentro dele.
 Aluno aluno1 = new Aluno();
 
 aluno1.Nome= "Arthur";
